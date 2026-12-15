@@ -1,0 +1,78 @@
+{
+  "stateEn": "Uttar Pradesh",
+  "stateHi": "उत्तर प्रदेश",
+  "catalogVersion": 1,
+  "updatedAt": "2026-12-15",
+  "districts": [
+    {
+      "code": "sre",
+      "en": "Saharanpur",
+      "hi": "सहारनपुर",
+      "offices": [
+        {
+          "srCode": "308",
+          "en": "Deoband",
+          "hi": "देवबन्द",
+          "effectiveDate": "2025-05-01",
+          "effectiveDateEn": "01 May 2025",
+          "effectiveDateHi": "01 मई 2025",
+          "dataVersion": 1,
+          "auditStatus": "digitized",
+          "asset": "assets/data/sr_308_deoband_2025.json",
+          "remotePath": "sre/sr_308_deoband_2025.json"
+        },
+        {
+          "srCode": "309",
+          "en": "Behat",
+          "hi": "बेहट",
+          "effectiveDate": "2025-05-01",
+          "effectiveDateEn": "01 May 2025",
+          "effectiveDateHi": "01 मई 2025",
+          "dataVersion": 1,
+          "auditStatus": "digitized",
+          "asset": "assets/data/sr_309_behat_2025.json",
+          "remotePath": "sre/sr_309_behat_2025.json"
+        },
+        {"srCode": "305", "en": "Sadar Saharanpur I", "hi": "सदर सहारनपुर प्रथम", "effectiveDate": "2025-05-01", "effectiveDateEn": "01 May 2025", "effectiveDateHi": "01 मई 2025", "dataVersion": 0, "auditStatus": "pending", "asset": "", "remotePath": ""},
+        {"srCode": "306", "en": "Sadar Saharanpur II", "hi": "सदर सहारनपुर द्वितीय", "effectiveDate": "2025-05-01", "effectiveDateEn": "01 May 2025", "effectiveDateHi": "01 मई 2025", "dataVersion": 0, "auditStatus": "pending", "asset": "", "remotePath": ""},
+        {"srCode": "307", "en": "Sadar Saharanpur III", "hi": "सदर सहारनपुर तृतीय", "effectiveDate": "2025-05-01", "effectiveDateEn": "01 May 2025", "effectiveDateHi": "01 मई 2025", "dataVersion": 0, "auditStatus": "pending", "asset": "", "remotePath": ""},
+        {"srCode": "310", "en": "Nakur", "hi": "नकुड़", "effectiveDate": "2025-05-01", "effectiveDateEn": "01 May 2025", "effectiveDateHi": "01 मई 2025", "dataVersion": 0, "auditStatus": "pending", "asset": "", "remotePath": ""},
+        {"srCode": "311", "en": "Rampur Maniharan", "hi": "रामपुर मनिहारान", "effectiveDate": "2025-05-01", "effectiveDateEn": "01 May 2025", "effectiveDateHi": "01 मई 2025", "dataVersion": 0, "auditStatus": "pending", "asset": "", "remotePath": ""}
+      ]
+    },
+    {
+      "code": "mzn",
+      "en": "Muzaffarnagar",
+      "hi": "मुजफ्फरनगर",
+      "offices": [
+        {"srCode": "mzn_sadar", "en": "Sadar Muzaffarnagar", "hi": "सदर मुजफ्फरनगर", "effectiveDate": "", "effectiveDateEn": "Check IGRS UP", "effectiveDateHi": "IGRS UP देखें", "dataVersion": 0, "auditStatus": "pending", "asset": "", "remotePath": ""},
+        {"srCode": "mzn_khatauli", "en": "Khatauli", "hi": "खतौली", "effectiveDate": "", "effectiveDateEn": "Check IGRS UP", "effectiveDateHi": "IGRS UP देखें", "dataVersion": 0, "auditStatus": "pending", "asset": "", "remotePath": ""}
+      ]
+    },
+    {
+      "code": "sml",
+      "en": "Shamli",
+      "hi": "शामली",
+      "offices": [
+        {"srCode": "sml_sadar", "en": "Shamli", "hi": "शामली", "effectiveDate": "", "effectiveDateEn": "Check IGRS UP", "effectiveDateHi": "IGRS UP देखें", "dataVersion": 0, "auditStatus": "pending", "asset": "", "remotePath": ""},
+        {"srCode": "sml_kairana", "en": "Kairana", "hi": "कैराना", "effectiveDate": "", "effectiveDateEn": "Check IGRS UP", "effectiveDateHi": "IGRS UP देखें", "dataVersion": 0, "auditStatus": "pending", "asset": "", "remotePath": ""}
+      ]
+    },
+    {
+      "code": "mrt",
+      "en": "Meerut",
+      "hi": "मेरठ",
+      "offices": [
+        {"srCode": "mrt_sadar", "en": "Sadar Meerut", "hi": "सदर मेरठ", "effectiveDate": "", "effectiveDateEn": "Check IGRS UP", "effectiveDateHi": "IGRS UP देखें", "dataVersion": 0, "auditStatus": "pending", "asset": "", "remotePath": ""}
+      ]
+    },
+    {
+      "code": "lko",
+      "en": "Lucknow",
+      "hi": "लखनऊ",
+      "offices": [
+        {"srCode": "lko_sadar", "en": "Sadar Lucknow", "hi": "सदर लखनऊ", "effectiveDate": "", "effectiveDateEn": "Check IGRS UP", "effectiveDateHi": "IGRS UP देखें", "dataVersion": 0, "auditStatus": "pending", "asset": "", "remotePath": ""}
+      ]
+    }
+  ]
+}
