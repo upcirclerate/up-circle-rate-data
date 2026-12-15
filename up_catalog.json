@@ -1,7 +1,7 @@
 {
   "stateEn": "Uttar Pradesh",
   "stateHi": "उत्तर प्रदेश",
-  "catalogVersion": 2,
+  "catalogVersion": 3,
   "updatedAt": "2026-12-15",
   "districts": [
     {
@@ -42,10 +42,10 @@
           "effectiveDate": "2025-05-01",
           "effectiveDateEn": "01 May 2025",
           "effectiveDateHi": "01 मई 2025",
-          "dataVersion": 0,
-          "auditStatus": "pending",
-          "asset": "",
-          "remotePath": ""
+          "dataVersion": 1,
+          "auditStatus": "digitized",
+          "asset": "assets/data/sr_306_sadar_iii_2025.json",
+          "remotePath": "sre/sr_306_sadar_iii_2025.json"
         },
         {
           "srCode": "307",
@@ -90,10 +90,10 @@
           "effectiveDate": "2025-05-01",
           "effectiveDateEn": "01 May 2025",
           "effectiveDateHi": "01 मई 2025",
-          "dataVersion": 0,
-          "auditStatus": "pending",
-          "asset": "",
-          "remotePath": ""
+          "dataVersion": 1,
+          "auditStatus": "digitized",
+          "asset": "assets/data/sr_310_rampur_maniharan_2025.json",
+          "remotePath": "sre/sr_310_rampur_maniharan_2025.json"
         }
       ]
     },
