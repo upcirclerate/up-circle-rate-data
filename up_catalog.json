@@ -1,7 +1,7 @@
 {
   "stateEn": "Uttar Pradesh",
   "stateHi": "उत्तर प्रदेश",
-  "catalogVersion": 3,
+  "catalogVersion": 4,
   "updatedAt": "2026-12-15",
   "districts": [
     {
@@ -66,7 +66,7 @@
           "effectiveDate": "2025-05-01",
           "effectiveDateEn": "01 May 2025",
           "effectiveDateHi": "01 मई 2025",
-          "dataVersion": 1,
+          "dataVersion": 2,
           "auditStatus": "digitized",
           "asset": "assets/data/sr_308_deoband_2025.json",
           "remotePath": "sre/sr_308_deoband_2025.json"
@@ -78,7 +78,7 @@
           "effectiveDate": "2025-05-01",
           "effectiveDateEn": "01 May 2025",
           "effectiveDateHi": "01 मई 2025",
-          "dataVersion": 1,
+          "dataVersion": 2,
           "auditStatus": "digitized",
           "asset": "assets/data/sr_309_behat_2025.json",
           "remotePath": "sre/sr_309_behat_2025.json"
