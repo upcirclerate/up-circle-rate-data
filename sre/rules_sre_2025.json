@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "districtCode": "sre",
+  "districtEn": "Saharanpur",
+  "districtHi": "सहारनपुर",
+  "effectiveDate": "2025-05-01",
+  "authorityEn": "Collector, Saharanpur (Order dt. 29 Apr 2025)",
+  "authorityHi": "कलेक्टर, सहारनपुर (आदेश दिनांक 29 अप्रैल 2025)",
+  "stampDuty": {
+    "baseMalePct": 5.0,
+    "urbanOrDaExtraPct": 2.0,
+    "femaleRebatePct": 1.0,
+    "femaleRebateMaxPropertyValue": 10000000,
+    "femaleRebateMaxAmount": 100000,
+    "jointRebatePct": 0.5,
+    "registrationFeePct": 1.0,
+    "noteEn": "Base UP stamp duty is 5% (+2% additional duty = 7% in Municipal / Nagar Panchayat / Development Authority areas). Women receive 1% rebate on properties up to Rs. 1 Crore.",
+    "noteHi": "उत्तर प्रदेश में मूल स्टाम्प शुल्क 5% है (नगर निगम/पालिका/पंचायत व विकास प्राधिकरण क्षेत्र में +2% अतिरिक्त = 7%)। महिला क्रेता को ₹1 करोड़ तक 1% छूट देय है।"
+  },
+  "nonAgriAdjustments": {
+    "rule7ParkPct": 10.0,
+    "rule7CornerPct": 10.0,
+    "rule7BothParkAndCornerPct": 20.0,
+    "rule7Commercial50mPct": 15.0,
+    "rule42TinyPlotMaxSqm": 20.0,
+    "rule42TinyPlotSurchargePct": 100.0,
+    "rule46UnlistedNewColonyPct": 20.0,
+    "rule46AppliesOnSegment": false,
+    "rule38SegmentLargePlotThresholdSqm": 2000.0,
+    "rule38SegmentExcessDiscountPct": 40.0,
+    "rule39LargePlotSlabs": [
+      {
+        "upToSqm": 1000.0,
+        "discountPct": 0.0
+      },
+      {
+        "upToSqm": 2000.0,
+        "discountPct": 20.0
+      },
+      {
+        "upToSqm": 3000.0,
+        "discountPct": 30.0
+      },
+      {
+        "upToSqm": null,
+        "discountPct": 40.0
+      }
+    ],
+    "rule17RegisteredIndustrialLandFactor": 0.7,
+    "rule33InstitutionalTownshipLandFactor": 0.7
+  },
+  "agriculturalSmallPlotRules": {
+    "smallPlotLimitHa": 0.1,
+    "rule20Tier1LimitHa": 0.05,
+    "rule20Tier2NonAgriFactor": 0.5,
+    "rule20InteriorSurchargePct": 100.0,
+    "rule21aRuralSmallPlotSurchargePct": 50.0,
+    "rule21aRuralSmallPlotAbadi200mSurchargePct": 100.0,
+    "rule21bAboveLimitAbadi200mSurchargePct": 50.0,
+    "rule21cSection80RemainderSurchargePct": 75.0,
+    "summaryEn": "Rule 20/21: Small agri plots <= 0.100 Ha (1000 Sq.m) in Urban/Semi-Urban/Developing villages on road or within 200m of Abadi are valued at Non-Agri rates (first 0.050 Ha at 100%, next 0.050 Ha at 50%). Other rural plots <= 0.100 Ha attract +50% (+100% within 200m of Abadi).",
+    "summaryHi": "नियम 20/21: नगरीय/अर्धनगरीय/विकासशील ग्रामों में 0.100 हे. तक की सड़क या आबादी के 200 मी. भीतर कृषि भूमि का मूल्यांकन अकृषक दर से होगा (0.050 हे. तक 100%, शेष 50%)। अन्य ग्रामीण क्षेत्रों में 0.100 हे. तक +50% (आबादी के 200 मी. भीतर +100%) वृद्धि देय है।"
+  },
+  "commercialAdjustments": {
+    "rule28SingleShopConstructionRateSqm": 17000,
+    "rule28GroundFloorWithRoofSurchargePct": 25.0,
+    "rule28SingleShopFloorDiscountsPct": {
+      "ground": 0.0,
+      "basementOrFirst": 60.0,
+      "second": 70.0,
+      "thirdAndAbove": 80.0
+    },
+    "rule29MultiShopFloorDiscountsPct": {
+      "ground": 0.0,
+      "basementOrFirst": 20.0,
+      "second": 30.0,
+      "third": 40.0,
+      "fourthAndAbove": 50.0
+    },
+    "rule29CommonFacilitiesSurchargePct": 10.0,
+    "rule29NonRoadFacingComplexDiscountPct": 25.0,
+    "rule40SegmentOfficeGodownDiscountThresholdSqm": 300.0,
+    "rule40SegmentOfficeGodownExcessDiscountPct": 20.0,
+    "rule44OfficeDiscountPct": 10.0,
+    "rule44GodownDiscountPct": 20.0,
+    "commercialDepreciationAllowed": false
+  },
+  "constructionRatesPrarup5": {
+    "categories": [
+      {
+        "id": "rcc",
+        "en": "RCC / RBC Roof",
+        "hi": "आर.सी.सी. / आर.बी.सी.",
+        "class1Sqm": 16000,
+        "class2Sqm": 15000
+      },
+      {
+        "id": "girder",
+        "en": "Kadi / Girder / Patiya / Daat",
+        "hi": "कड़ी / गर्डर / पटिया / डाट",
+        "class1Sqm": 8000,
+        "class2Sqm": 8000
+      },
+      {
+        "id": "tinshed",
+        "en": "Tin / Asbestos / Fiber Shed",
+        "hi": "टीनशेड / एस्बेसटस / फाइबर शेड",
+        "class1Sqm": 7000,
+        "class2Sqm": 7000
+      },
+      {
+        "id": "kachha",
+        "en": "Kachha / Chhappar / Khaprail",
+        "hi": "कच्चा / छप्पर / खपरैल",
+        "class1Sqm": 5000,
+        "class2Sqm": 5000
+      }
+    ],
+    "industrialDoubleHeightAbove18ftSurchargePct": 30.0,
+    "depreciationByAgeYears": [
+      {
+        "upToYears": 20,
+        "pct": 0.0
+      },
+      {
+        "upToYears": 25,
+        "pct": 20.0
+      },
+      {
+        "upToYears": 30,
+        "pct": 25.0
+      },
+      {
+        "upToYears": null,
+        "pct": 30.0
+      }
+    ],
+    "coveredParkingRs": 300000,
+    "openParkingRs": 150000,
+    "boundaryWallPerBrickRs": 7
+  },
+  "ruralAssetsRule18And19": {
+    "submersibleOrTubewellRs": 80000,
+    "tubewellKothaExtraRs": 50000,
+    "boringRs": 20000,
+    "handpumpRs": 10000,
+    "bambooPerPoleRs": 200,
+    "trees": {
+      "fruitA": {
+        "en": "Fruit Trees (Mango, Guava, Jamun/Jackfruit)",
+        "hi": "फलदार वृक्ष (आम, अमरूद, कटहल)",
+        "age0_5": 1000,
+        "age5_15": 3000,
+        "age15_25": 5000,
+        "age25p": 9000
+      },
+      "timberB": {
+        "en": "Timber Trees (Neem, Sheesham, Teak, Sal)",
+        "hi": "इमारती वृक्ष (नीम, शीशम, सागौन)",
+        "age0_5": 2000,
+        "age5_15": 5000,
+        "age15_25": 10000,
+        "age25p": 20000
+      },
+      "shadeC": {
+        "en": "Other Trees (Banyan, Peepal, Babool, Amla)",
+        "hi": "अन्य वृक्ष (बरगद, पीपल, बबूल, आंवला)",
+        "age0_5": 1000,
+        "age5_15": 1200,
+        "age15_25": 2000,
+        "age25p": 5000
+      },
+      "poplarD": {
+        "en": "Eucalyptus / Poplar",
+        "hi": "यूकेलिप्टस / पापुलर",
+        "age0_5": 1000,
+        "age5_15": 3000,
+        "age15_25": 5000,
+        "age25p": 8000
+      }
+    }
+  }
+}
